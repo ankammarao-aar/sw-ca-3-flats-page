@@ -28,13 +28,72 @@
     ></script>
   </head>
   <body>
-    <div
-      class="flats-home-page-bg-container d-flex flex-column justify-content-end"
-    >
-      <div class="sunrise-card">
-        <h1 class="sunrise-card-heading">Sunrise Avenue</h1>
-        <p class="sunrise-card-para">Move to what moves you.</p>
-        <button class="sunrise-card-button">Book Flat</button>
+    <div id="sectionSunriseAvenueHomePage">
+      <div
+        class="flats-home-page-bg-container d-flex flex-column justify-content-end"
+      >
+        <div class="sunrise-card">
+          <h1 class="sunrise-card-heading">Sunrise Avenue</h1>
+          <p class="sunrise-card-para">Move to what moves you.</p>
+          <button
+            class="sunrise-card-button"
+            onclick="display('sectionFlatsListPage')"
+          >
+            Book Flat
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="sectionFlatsListPage">
+      <div class="flats-list-page-bg-container">
+        <h1 class="flats-list-page-heading">Sunrise Avenue</h1>
+        <div class="flats-list-page-card d-flex flex-row mb-3">
+          <img
+            src="https://assets.ccbp.in/frontend/static-website/flats-list-card1-img.png"
+            class="flats-list-page-card-img"
+          />
+          <div>
+            <h1 class="flats-list-card-heading">3BHK Flat</h1>
+            <p class="flats-list-card-para">
+              This is a fully furnished house with handmade furniture including
+              a luxury en-suite facilities pack. Its built-up area is about
+              1600sq.ft. A spacious home for you to live in.
+            </p>
+          </div>
+        </div>
+
+        <div class="flats-list-page-card d-flex flex-row mb-3">
+          <img
+            src="https://assets.ccbp.in/frontend/static-website/flats-list-card2-img.png"
+            class="flats-list-page-card-img"
+          />
+          <div>
+            <h1 class="flats-list-card-heading">2BHK Flat</h1>
+            <p class="flats-list-card-para">
+              A minimalist house made for modern-day families. It is fully
+              furnished with trending furniture. Its built-up area is about
+              1200ssq.ft.
+            </p>
+          </div>
+        </div>
+
+        <div class="flats-list-page-card d-flex flex-row mb-3">
+          <img
+            src="https://assets.ccbp.in/frontend/static-website/flats-list-card3-img.png"
+            class="flats-list-page-card-img"
+          />
+          <div>
+            <h1 class="flats-list-card-heading">4BHK Flat</h1>
+            <p class="flats-list-card-para">
+              A contemporary home with more color and vibrancy. It is fully
+              furnished with elegant furniture. Its built-up area is about
+              3600sq.ft.
+            </p>
+          </div>
+        </div>
+
+        <button class="flats-list-page-button" onclick="display('sectionSunriseAvenueHomePage')">Back</button>
       </div>
     </div>
 

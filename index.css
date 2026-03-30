@@ -35,3 +35,49 @@
     border-radius: 6px;
     margin: 10px;
 }
+
+.flats-list-page-bg-container {
+    background-color: #222222;
+    background-size: cover;
+    font-family: "Bree Serif";
+    padding: 22px;
+}
+
+.flats-list-page-heading {
+    font-size: 28px;
+    color: #f19116;
+}
+
+.flats-list-page-card {
+    height: 36vh;
+    background-color: #ffffff;
+    background-size: cover;
+    border-radius: 6px;
+}
+
+.flats-list-page-card-img {
+    height: 36vh;
+    width: 100px;
+}
+
+.flats-list-card-heading {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0f0e46;
+    margin: 12px;
+}
+
+.flats-list-card-para {
+    font-size: 14px;
+    color: #7b8794;
+    margin: 12px;
+}
+
+.flats-list-page-button {
+    width: 95px;
+    height: 38px;
+    background-color: #f19116;
+    color: #ffffff;
+    border: 0px;
+    border-radius: 6px;
+}

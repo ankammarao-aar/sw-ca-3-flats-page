@@ -1,1 +1,37 @@
-@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Bree Serif:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.flats-home-page-bg-container {
+  height: 100vh;
+  background-image: url("https://assets.ccbp.in/frontend/static-website/flats-list-bg.png");
+  background-size: cover;
+}
+
+.sunrise-card {
+    background-color: #ffffff;
+    text-align: center;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+    font-family: "Bree Serif";
+    padding: 22px;
+}
+
+.sunrise-card-heading {
+    font-size: 20px;
+    color: #f19116;
+}
+
+.sunrise-card-para {
+    font-size: 14px;
+    color: #7b8794;
+}
+
+.sunrise-card-button {
+    font-size: 12px;
+    width: 90px;
+    height: 38px;
+    background-color: #f19116;
+    color: #ffffff;
+    border: 0px;
+    border-radius: 6px;
+    margin: 10px;
+}

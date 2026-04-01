@@ -81,3 +81,47 @@
     border: 0px;
     border-radius: 6px;
 }
+
+.flat-page-bg-container {
+    background-size: cover;
+    background-color: #222222;
+    font-family: "Bree Serif";
+}
+
+.flat-page-image {
+    height: 50vh;
+    width: 100vw;
+}
+
+.flat-bottom-card {
+    padding: 18px;
+}
+
+.flat-bottom-card-heading {
+    font-size: 26px;
+    color: #f19116;
+}
+
+.flat-icon-image {
+    height: 25px;
+}
+
+.flat-address-text {
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.line {
+    border: 1px solid #ffffff;
+}
+
+.confirm-button {
+    width: 100px;
+    height: 38px;
+    font-size: 12px;
+    background-color: #f19116;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    margin: 8px;
+}
